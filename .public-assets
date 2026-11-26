@@ -1,0 +1,12 @@
+# Binary assets shipped with this repo: <glob> | <licence> | <source>
+# Credits in assets/CREDITS.md ; the CC BY 3.0 licence of the head scan in
+# assets/models/lee_perry_smith/LICENCE.md. Read by ~/bin/public-audit (1.2.0+).
+assets/env_1k.hdr | CC0 | https://polyhaven.com/a/symmetrical_garden_02
+assets/backdrop.jpg | CC0 | https://polyhaven.com/a/symmetrical_garden_02
+assets/models/dirty_football/* | CC0 | https://polyhaven.com/a/dirty_football
+assets/models/fern_02/* | CC0 | https://polyhaven.com/a/fern_02
+assets/models/painted_wooden_bench/* | CC0 | https://polyhaven.com/a/painted_wooden_bench
+assets/models/potted_plant_02/* | CC0 | https://polyhaven.com/a/potted_plant_02
+assets/models/lee_perry_smith/* | CC-BY-3.0 | https://github.com/mrdoob/three.js/tree/r147/examples/models/gltf/LeePerrySmith
+assets/textures/bicolour_gravel_* | CC0 | https://polyhaven.com/a/bicolour_gravel
+assets/textures/old_stone_wall_* | CC0 | https://polyhaven.com/a/old_stone_wall

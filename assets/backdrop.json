@@ -1,0 +1,15 @@
+{
+ "u0": -0.050048828125,
+ "u1": 0.1298828125,
+ "e0": -5.9765625,
+ "e1": 23.994140625,
+ "S": 16.0,
+ "pow": 4,
+ "view_u": 0.04,
+ "sun_u": 0.60025,
+ "sun_elev": 65.885,
+ "sunIntensity": 4.8,
+ "note": "crop of symmetrical_garden_02 4k, encoded v=(L/S)^(1/4); sun measured in the 4k HDRI; sun intensity = 3x the sky irradiance on a horizontal surface",
+ "sun_az_offset": -70,
+ "sun_elev_used": 48
+}
